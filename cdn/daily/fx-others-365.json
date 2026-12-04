@@ -1,25 +1,16 @@
 {
-  "generatedAt": "2026-12-03T06:36:06.212Z",
-  "asof": "2026-12-01",
+  "generatedAt": "2026-12-04T06:25:26.882Z",
+  "asof": "2026-12-02",
   "latest": {
-    "date": "2026-12-01",
-    "euro_achat": 142.3807,
-    "euro_vente": 143.3801,
-    "peso_dom_achat": 2.1398,
-    "peso_dom_vente": 2.1549,
-    "dol_can_achat": 91.6443,
-    "dol_can_vente": 92.2876
+    "date": "2026-12-02",
+    "euro_achat": 142.0242,
+    "euro_vente": 143.0217,
+    "peso_dom_achat": 2.1325,
+    "peso_dom_vente": 2.1474,
+    "dol_can_achat": 91.6361,
+    "dol_can_vente": 92.2797
   },
   "history": [
-    {
-      "date": "2025-05-10",
-      "euro_achat": 146.6711,
-      "euro_vente": 147.052,
-      "peso_dom_achat": 2.2242,
-      "peso_dom_vente": 2.23,
-      "dol_can_achat": 93.8163,
-      "dol_can_vente": 94.0599
-    },
     {
       "date": "2025-05-13",
       "euro_achat": 146.9147,
@@ -3295,6 +3286,15 @@
       "peso_dom_vente": 2.1549,
       "dol_can_achat": 91.6443,
       "dol_can_vente": 92.2876
+    },
+    {
+      "date": "2026-12-02",
+      "euro_achat": 142.0242,
+      "euro_vente": 143.0217,
+      "peso_dom_achat": 2.1325,
+      "peso_dom_vente": 2.1474,
+      "dol_can_achat": 91.6361,
+      "dol_can_vente": 92.2797
     }
   ],
   "source": "fx-history-standardized",
