@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T10:18:52.419Z",
+  "generated_at": "2026-12-09T10:22:31.384Z",
   "dataset": "haiti_minimum_wage",
   "sources": {
     "current": "https://haiti-economie-api.onrender.com/api/minimum-wage-haiti/current",
