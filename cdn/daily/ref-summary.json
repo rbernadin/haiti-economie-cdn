@@ -1,36 +1,16 @@
 {
-  "asof": "Tue Dec 01",
-  "generatedAt": "2026-12-03T13:00:51.412Z",
+  "asof": "Wed Dec 09",
+  "generatedAt": "2026-12-10T12:57:58.192Z",
   "data": {
     "latest": {
-      "date": "Tue Dec 01",
-      "taux_ref": 130.8014,
-      "volume_achat": 24756736.42,
-      "volume_vente": 24310382.33
+      "date": "Wed Dec 09",
+      "taux_ref": 130.8617,
+      "volume_achat": 17015613.05,
+      "volume_vente": 17301206.41
     },
-    "dailyPct": -0.029960119412471287,
+    "dailyPct": -0.058042870769834366,
     "variant": "green",
     "chart": [
-      {
-        "date": "Mon Nov 02",
-        "ref": 130.7348
-      },
-      {
-        "date": "Tue Nov 03",
-        "ref": 130.6743
-      },
-      {
-        "date": "Wed Nov 04",
-        "ref": 130.7644
-      },
-      {
-        "date": "Thu Nov 05",
-        "ref": 130.8193
-      },
-      {
-        "date": "Fri Nov 06",
-        "ref": 130.7542
-      },
       {
         "date": "Mon Nov 09",
         "ref": 130.7125
@@ -90,6 +70,26 @@
       {
         "date": "Tue Dec 01",
         "ref": 130.8014
+      },
+      {
+        "date": "Wed Dec 02",
+        "ref": 130.8297
+      },
+      {
+        "date": "Thu Dec 03",
+        "ref": 130.91
+      },
+      {
+        "date": "Mon Dec 07",
+        "ref": 130.8514
+      },
+      {
+        "date": "Tue Dec 08",
+        "ref": 130.9377
+      },
+      {
+        "date": "Wed Dec 09",
+        "ref": 130.8617
       }
     ]
   }
