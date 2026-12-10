@@ -1,19 +1,13 @@
 {
-  "generatedAt": "2026-12-09T06:30:56.735Z",
-  "asof": "2026-12-07",
+  "generatedAt": "2026-12-10T06:31:03.981Z",
+  "asof": "2026-12-08",
   "latest": {
-    "date": "2026-12-07",
-    "taux_ref": 130.8514,
-    "volume_achat": 14963464.5,
-    "volume_vente": 14864553.7
+    "date": "2026-12-08",
+    "taux_ref": 130.9377,
+    "volume_achat": 27126439.07,
+    "volume_vente": 26868904.6
   },
   "history": [
-    {
-      "date": "2025-10-30",
-      "taux_ref": 130.5749,
-      "volume_achat": 13259117.58,
-      "volume_vente": 13240388.56
-    },
     {
       "date": "2025-10-31",
       "taux_ref": 130.6398,
@@ -1567,6 +1561,12 @@
       "taux_ref": 130.8514,
       "volume_achat": 14963464.5,
       "volume_vente": 14864553.7
+    },
+    {
+      "date": "2026-12-08",
+      "taux_ref": 130.9377,
+      "volume_achat": 27126439.07,
+      "volume_vente": 26868904.6
     }
   ],
   "source": "fx-history-standardized",
