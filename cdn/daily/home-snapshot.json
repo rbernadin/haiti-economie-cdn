@@ -1,9 +1,9 @@
 {
-  "asof": "2026-12-11",
-  "generatedAt": "2026-12-11T12:57:38.449Z",
+  "asof": "2026-12-13",
+  "generatedAt": "2026-12-13T12:57:52.038Z",
   "data": {
     "version": "home-snapshot-v2-debug",
-    "generated_at": "2026-12-11T12:57:38.432Z",
+    "generated_at": "2026-12-13T12:57:51.915Z",
     "cards": {
       "trade": {
         "latest": {
@@ -896,26 +896,6 @@
           "material_footprint_per_capita": 2.406
         }
       },
-      "credit_private_sector": {
-        "latest": {
-          "year": 2024,
-          "dcps_gdp_pct": 4.11
-        },
-        "history": [
-          {
-            "year": 2023,
-            "dcps_gdp_pct": 5.17
-          },
-          {
-            "year": 2024,
-            "dcps_gdp_pct": 4.11
-          }
-        ],
-        "prev": {
-          "year": 2023,
-          "dcps_gdp_pct": 5.17
-        }
-      },
       "reserves_ex_gold": {
         "latest": {
           "year": 2024,
@@ -936,9 +916,29 @@
           "fi_res_xgld_cd": 2466360229.76
         }
       },
+      "credit_private_sector": {
+        "latest": {
+          "year": 2024,
+          "dcps_gdp_pct": 4.11
+        },
+        "history": [
+          {
+            "year": 2023,
+            "dcps_gdp_pct": 5.17
+          },
+          {
+            "year": 2024,
+            "dcps_gdp_pct": 4.11
+          }
+        ],
+        "prev": {
+          "year": 2023,
+          "dcps_gdp_pct": 5.17
+        }
+      },
       "remittances": {
         "schema": 1,
-        "generated_at": "2026-12-11T12:57:38.212Z",
+        "generated_at": "2026-12-13T12:57:51.420Z",
         "latest": {
           "date": "2026-05-02",
           "total_rec": 445395512.66
@@ -1072,26 +1072,6 @@
           }
         }
       },
-      "electricity_access": {
-        "latest": {
-          "year": 2024,
-          "eg_elc_accs_zs": null
-        },
-        "history": [
-          {
-            "year": 2023,
-            "eg_elc_accs_zs": 51.3
-          },
-          {
-            "year": 2024,
-            "eg_elc_accs_zs": null
-          }
-        ],
-        "prev": {
-          "year": 2023,
-          "eg_elc_accs_zs": 51.3
-        }
-      },
       "gni_ppp_per_capita": {
         "history": [
           {
@@ -1110,6 +1090,26 @@
         "prev": {
           "year": 2023,
           "ny_gnp_pcap_pp_cd": "3280.0000"
+        }
+      },
+      "electricity_access": {
+        "latest": {
+          "year": 2024,
+          "eg_elc_accs_zs": null
+        },
+        "history": [
+          {
+            "year": 2023,
+            "eg_elc_accs_zs": 51.3
+          },
+          {
+            "year": 2024,
+            "eg_elc_accs_zs": null
+          }
+        ],
+        "prev": {
+          "year": 2023,
+          "eg_elc_accs_zs": 51.3
         }
       }
     }
