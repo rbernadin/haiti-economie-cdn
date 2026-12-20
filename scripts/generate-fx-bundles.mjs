@@ -11,6 +11,8 @@ const ENDPOINT = `${API_BASE}/api/fx-history-standardized`;
 const OUT_DIR = path.resolve(__dirname, "..", "cdn", "daily");
 
 function n(v) {
+  if (typeof v !== "number" && typeof v !== "string") return null;
+  if (typeof v === "string" && v.trim() === "") return null;
   const x = Number(v);
   return Number.isFinite(x) ? x : null;
 }
@@ -75,7 +77,7 @@ function bestBank(latest, mode /* "buy" | "sell" */) {
   for (const b of banks) {
     const field = `${b.key}_${mode === "buy" ? "achat" : "vente"}`;
     const value = n(latest?.[field]);
-    if (value == null) continue;
+    if (value == null || value <= 0) continue;
 
     if (!best) best = { bank: b.label, field, value };
     else if (mode === "buy" && value > best.value) best = { bank: b.label, field, value };
