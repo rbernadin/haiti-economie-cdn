@@ -1,25 +1,16 @@
 {
-  "generatedAt": "2026-12-19T06:20:47.983Z",
-  "asof": "2026-12-17",
+  "generatedAt": "2026-12-20T06:21:39.807Z",
+  "asof": "2026-12-18",
   "latest": {
-    "date": "2026-12-17",
-    "volume_achat": 15794419.25,
-    "volume_vente": 15716442.79,
+    "date": "2026-12-18",
+    "volume_achat": 22031793.63,
+    "volume_vente": 22097838.18,
     "intervention_us_achat": null,
     "intervention_us_vente": null,
     "intervention_euro_achat": null,
     "intervention_euro_vente": null
   },
   "history": [
-    {
-      "date": "2025-05-30",
-      "volume_achat": 12913364.62,
-      "volume_vente": 12392286.6,
-      "intervention_us_achat": null,
-      "intervention_us_vente": null,
-      "intervention_euro_achat": null,
-      "intervention_euro_vente": null
-    },
     {
       "date": "2025-05-31",
       "volume_achat": 11239632.92,
@@ -3291,6 +3282,15 @@
       "date": "2026-12-17",
       "volume_achat": 15794419.25,
       "volume_vente": 15716442.79,
+      "intervention_us_achat": null,
+      "intervention_us_vente": null,
+      "intervention_euro_achat": null,
+      "intervention_euro_vente": null
+    },
+    {
+      "date": "2026-12-18",
+      "volume_achat": 22031793.63,
+      "volume_vente": 22097838.18,
       "intervention_us_achat": null,
       "intervention_us_vente": null,
       "intervention_euro_achat": null,
