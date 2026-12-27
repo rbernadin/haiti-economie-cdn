@@ -1,52 +1,16 @@
 {
-  "asof": "Fri Dec 11",
-  "generatedAt": "2026-12-13T12:57:50.055Z",
+  "asof": "2026-12-24",
+  "generatedAt": "2026-12-27T05:59:35.960Z",
   "data": {
     "latest": {
-      "date": "Fri Dec 11",
-      "taux_ref": 130.7759,
-      "volume_achat": 15700454.8,
-      "volume_vente": 16176996.78
+      "date": "2026-12-24",
+      "taux_ref": 130.8687,
+      "volume_achat": 24401791.75,
+      "volume_vente": 22890376.49
     },
-    "dailyPct": -0.04792163780413933,
-    "variant": "green",
+    "dailyPct": 0.04,
+    "variant": "red",
     "chart": [
-      {
-        "date": "Wed Nov 11",
-        "ref": 130.7359
-      },
-      {
-        "date": "Thu Nov 12",
-        "ref": 130.7907
-      },
-      {
-        "date": "Fri Nov 13",
-        "ref": 130.7434
-      },
-      {
-        "date": "Mon Nov 16",
-        "ref": 130.6701
-      },
-      {
-        "date": "Tue Nov 17",
-        "ref": 130.7561
-      },
-      {
-        "date": "Thu Nov 19",
-        "ref": 130.8203
-      },
-      {
-        "date": "Sun Nov 22",
-        "ref": 130.8773018
-      },
-      {
-        "date": "Mon Nov 23",
-        "ref": 130.7726
-      },
-      {
-        "date": "Tue Nov 24",
-        "ref": 130.8509
-      },
       {
         "date": "Wed Nov 25",
         "ref": 130.8901
@@ -90,6 +54,42 @@
       {
         "date": "Fri Dec 11",
         "ref": 130.7759
+      },
+      {
+        "date": "Mon Dec 14",
+        "ref": 130.7367
+      },
+      {
+        "date": "Tue Dec 15",
+        "ref": 130.8177
+      },
+      {
+        "date": "Wed Dec 16",
+        "ref": 130.7523
+      },
+      {
+        "date": "Thu Dec 17",
+        "ref": 130.7974
+      },
+      {
+        "date": "Fri Dec 18",
+        "ref": 130.8622
+      },
+      {
+        "date": "Mon Dec 21",
+        "ref": 130.7603
+      },
+      {
+        "date": "Tue Dec 22",
+        "ref": 130.8375
+      },
+      {
+        "date": "Wed Dec 23",
+        "ref": 130.8138
+      },
+      {
+        "date": "Thu Dec 24",
+        "ref": 130.8687
       }
     ]
   }
