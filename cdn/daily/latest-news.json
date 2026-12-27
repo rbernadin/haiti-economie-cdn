@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-12-26T13:22:20.109Z",
+  "generated_at": "2026-12-27T13:22:57.581Z",
   "source": "https://haiti-economie-api.onrender.com/api/wp/posts?per_page=12&page=1",
   "items": [
+    {
+      "id": 11721,
+      "slug": "etats-unis-les-democrates-placent-la-protection-des-immigrants-au-coeur-de-leur-agenda-pour-2027",
+      "date": "2026-12-26T16:21:58",
+      "modified": "2026-12-26T16:21:59",
+      "title": {
+        "rendered": "États-Unis : les démocrates placent la protection des immigrants au cœur de leur agenda pour 2027"
+      },
+      "excerpt": {
+        "rendered": "<p>Les priorités migratoires des démocrates au Congrès américain pour 2027 ouvrent de nouvelles perspectives pour la communauté haïtienne, notamment les anciens bénéficiaires du TPS, malgré les obstacles liés au pouvoir présidentiel.</p>\n",
+        "protected": false
+      },
+      "featured_image": "https://haitieconomie.com/wp-content/uploads/2026/12/hakeem-jeffries-agenda-migratoire-democrates-2027.jpg",
+      "primary_category": null,
+      "primary_category_slug": null,
+      "categories_names": [],
+      "categories_slugs": []
+    },
     {
       "id": 11718,
       "slug": "haiti-les-transferts-de-la-diaspora-devraient-augmenter-de-156-en-2026",
@@ -195,24 +213,6 @@
         "protected": false
       },
       "featured_image": "https://haitieconomie.com/wp-content/uploads/2026/10/crise-mondiale-diesel-haiti-camions-station-service.jpg",
-      "primary_category": null,
-      "primary_category_slug": null,
-      "categories_names": [],
-      "categories_slugs": []
-    },
-    {
-      "id": 11642,
-      "slug": "riz-les-prix-mondiaux-repartent-a-la-hausse-tires-par-lindica",
-      "date": "2026-10-04T10:59:45",
-      "modified": "2026-10-04T11:03:23",
-      "title": {
-        "rendered": "Riz : les prix mondiaux repartent à la hausse, tirés par l’Indica"
-      },
-      "excerpt": {
-        "rendered": "<p>L’indice FAO des prix du riz a progressé de 1,4 % en septembre. L’Indica poursuit sa hausse, tandis que le riz américain dépasse 600 dollars la tonne.</p>\n",
-        "protected": false
-      },
-      "featured_image": "https://haitieconomie.com/wp-content/uploads/2026/10/prix-mondial-riz-fao-haiti.jpg",
       "primary_category": null,
       "primary_category_slug": null,
       "categories_names": [],
