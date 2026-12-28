@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-12-27T13:22:57.581Z",
+  "generated_at": "2026-12-28T13:24:52.239Z",
   "source": "https://haiti-economie-api.onrender.com/api/wp/posts?per_page=12&page=1",
   "items": [
+    {
+      "id": 11724,
+      "slug": "transferts-dargent-la-menace-americaine-contre-la-somalie-rappelle-la-vulnerabilite-economique-dhaiti",
+      "date": "2026-12-28T07:26:00",
+      "modified": "2026-12-27T23:03:12",
+      "title": {
+        "rendered": "Transferts d’argent : la menace américaine contre la Somalie rappelle la vulnérabilité économique d’Haïti"
+      },
+      "excerpt": {
+        "rendered": "<p>Le projet de Donald Trump d’interdire les transferts d’argent vers la Somalie rappelle le précédent de l’embargo de 1994 contre Haïti. Avec des transferts estimés à 5,3 milliards de dollars en 2026, l’économie haïtienne est aujourd’hui beaucoup plus vulnérable à d’éventuelles restrictions américaines.</p>\n",
+        "protected": false
+      },
+      "featured_image": "https://haitieconomie.com/wp-content/uploads/2026/12/brh-transferts-diaspora-vulnerabilite-economique-haiti.jpg",
+      "primary_category": null,
+      "primary_category_slug": null,
+      "categories_names": [],
+      "categories_slugs": []
+    },
     {
       "id": 11721,
       "slug": "etats-unis-les-democrates-placent-la-protection-des-immigrants-au-coeur-de-leur-agenda-pour-2027",
@@ -195,24 +213,6 @@
         "protected": false
       },
       "featured_image": "https://haitieconomie.com/wp-content/uploads/2026/10/semaine-industrie-haiti-caribbean-bottling-company-2026.jpg",
-      "primary_category": null,
-      "primary_category_slug": null,
-      "categories_names": [],
-      "categories_slugs": []
-    },
-    {
-      "id": 11646,
-      "slug": "crise-mondiale-du-diesel-quels-risques-pour-leconomie-haitienne",
-      "date": "2026-10-05T07:35:00",
-      "modified": "2026-10-04T13:08:12",
-      "title": {
-        "rendered": "Crise mondiale du diesel : quels risques pour l’économie haïtienne ?"
-      },
-      "excerpt": {
-        "rendered": "<p>Les tensions sur l’approvisionnement mondial en diesel inquiètent les grandes économies. En Haïti, une hausse prolongée des prix pourrait se répercuter sur le transport, l’énergie et le coût de nombreux biens.</p>\n",
-        "protected": false
-      },
-      "featured_image": "https://haitieconomie.com/wp-content/uploads/2026/10/crise-mondiale-diesel-haiti-camions-station-service.jpg",
       "primary_category": null,
       "primary_category_slug": null,
       "categories_names": [],
