@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-29T06:24:09.595Z",
-  "asof": "2026-12-24",
+  "generatedAt": "2026-12-30T06:24:20.525Z",
+  "asof": "2026-12-28",
   "transactions": {
-    "volume_achat": 24401791.75,
-    "volume_vente": 22890376.49,
-    "pct_volume_achat": -2.8154384332722744,
-    "pct_volume_vente": -8.620444150215732
+    "volume_achat": 22843026.08,
+    "volume_vente": 23478996.87,
+    "pct_volume_achat": -6.387914813673475,
+    "pct_volume_vente": 2.571475310845806
   },
   "marche_bancaire": {
-    "achat": 130.6811,
-    "vente": 131.7768,
-    "pct_achat": 0.06999020596570253,
-    "pct_vente": 0.059985816012118456
+    "achat": 130.6225,
+    "vente": 131.7105,
+    "pct_achat": -0.044841985566378174,
+    "pct_vente": -0.050312346331078346
   },
   "interventions": {
     "intervention_us_achat": 0,
@@ -24,13 +24,13 @@
     "pct_total_usd_plus_eur": null
   },
   "autres_devises": {
-    "euro_vente": 140.973,
-    "pct_euro_vente": 0,
-    "euro_achat": 139.9961,
-    "peso_dom_achat": 2.152,
-    "peso_dom_vente": 2.1671,
-    "dol_can_achat": 91.1887,
-    "dol_can_vente": 91.825
+    "euro_vente": 141.0407,
+    "pct_euro_vente": 0.048023380363597046,
+    "euro_achat": 140.0688,
+    "peso_dom_achat": 2.1422,
+    "peso_dom_vente": 2.157,
+    "dol_can_achat": 91.2041,
+    "dol_can_vente": 91.8369
   },
   "best_bank": {
     "best_buy_usd": {
