@@ -1,56 +1,56 @@
 {
-  "asof": "2026-12-27",
-  "generatedAt": "2026-12-27T05:59:33.574Z",
+  "asof": "2027-01-01",
+  "generatedAt": "2027-01-01T04:51:47.957Z",
   "data": {
     "ref": {
-      "value": 130.8687,
-      "change": 0.05,
+      "value": 130.951,
+      "change": 0.0549,
       "percent": 0.04
     },
     "tma": {
-      "value": 131.7768,
-      "change": 0.08,
-      "percent": 0.06
+      "value": 131.6182,
+      "change": 0.0658,
+      "percent": 0.05
     },
     "euro_achat": {
-      "value": 139.9961,
-      "change": 0,
-      "percent": 0
+      "value": 139.0902,
+      "change": -0.4961,
+      "percent": -0.36
     },
     "euro_vente": {
-      "value": 140.973,
-      "change": 0,
-      "percent": 0
+      "value": 139.7876,
+      "change": -0.7343,
+      "percent": -0.52
     },
     "peso_dom_achat": {
-      "value": 2.152,
-      "change": 0,
-      "percent": 0
+      "value": 2.1305,
+      "change": -0.0091,
+      "percent": -0.43
     },
     "peso_dom_vente": {
-      "value": 2.1671,
-      "change": 0,
-      "percent": 0
+      "value": 2.1412,
+      "change": -0.0127,
+      "percent": -0.59
     },
     "dol_can_achat": {
-      "value": 91.1887,
-      "change": 0,
-      "percent": 0
+      "value": 90.837,
+      "change": -0.3171,
+      "percent": -0.35
     },
     "dol_can_vente": {
-      "value": 91.825,
-      "change": 0,
-      "percent": 0
+      "value": 91.2924,
+      "change": -0.4727,
+      "percent": -0.52
     },
     "marche_banc_achat": {
-      "value": 130.6811,
-      "change": 0.09,
+      "value": 130.8184,
+      "change": 0.0915,
       "percent": 0.07
     },
     "marche_banc_vente": {
-      "value": 131.7768,
-      "change": 0.08,
-      "percent": 0.06
+      "value": 131.6182,
+      "change": 0.0658,
+      "percent": 0.05
     }
   }
 }

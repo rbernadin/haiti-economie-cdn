@@ -1,95 +1,95 @@
 {
-  "asof": "2026-12-24",
-  "generatedAt": "2026-12-27T05:59:35.960Z",
+  "asof": "2026-12-30",
+  "generatedAt": "2027-01-01T04:51:52.343Z",
   "data": {
     "latest": {
-      "date": "2026-12-24",
-      "taux_ref": 130.8687,
-      "volume_achat": 24401791.75,
-      "volume_vente": 22890376.49
+      "date": "2026-12-30",
+      "taux_ref": 130.951,
+      "volume_achat": 24827484.25,
+      "volume_vente": 24849140
     },
     "dailyPct": 0.04,
     "variant": "red",
     "chart": [
       {
-        "date": "Wed Nov 25",
-        "ref": 130.8901
-      },
-      {
-        "date": "Thu Nov 26",
-        "ref": 130.8352
-      },
-      {
-        "date": "Mon Nov 30",
-        "ref": 130.8406
-      },
-      {
-        "date": "Tue Dec 01",
+        "date": "2026-12-01",
         "ref": 130.8014
       },
       {
-        "date": "Wed Dec 02",
+        "date": "2026-12-02",
         "ref": 130.8297
       },
       {
-        "date": "Thu Dec 03",
+        "date": "2026-12-03",
         "ref": 130.91
       },
       {
-        "date": "Mon Dec 07",
+        "date": "2026-12-07",
         "ref": 130.8514
       },
       {
-        "date": "Tue Dec 08",
+        "date": "2026-12-08",
         "ref": 130.9377
       },
       {
-        "date": "Wed Dec 09",
+        "date": "2026-12-09",
         "ref": 130.8617
       },
       {
-        "date": "Thu Dec 10",
+        "date": "2026-12-10",
         "ref": 130.8386
       },
       {
-        "date": "Fri Dec 11",
+        "date": "2026-12-11",
         "ref": 130.7759
       },
       {
-        "date": "Mon Dec 14",
+        "date": "2026-12-14",
         "ref": 130.7367
       },
       {
-        "date": "Tue Dec 15",
+        "date": "2026-12-15",
         "ref": 130.8177
       },
       {
-        "date": "Wed Dec 16",
+        "date": "2026-12-16",
         "ref": 130.7523
       },
       {
-        "date": "Thu Dec 17",
+        "date": "2026-12-17",
         "ref": 130.7974
       },
       {
-        "date": "Fri Dec 18",
+        "date": "2026-12-18",
         "ref": 130.8622
       },
       {
-        "date": "Mon Dec 21",
+        "date": "2026-12-21",
         "ref": 130.7603
       },
       {
-        "date": "Tue Dec 22",
+        "date": "2026-12-22",
         "ref": 130.8375
       },
       {
-        "date": "Wed Dec 23",
+        "date": "2026-12-23",
         "ref": 130.8138
       },
       {
-        "date": "Thu Dec 24",
+        "date": "2026-12-24",
         "ref": 130.8687
+      },
+      {
+        "date": "2026-12-28",
+        "ref": 130.8335
+      },
+      {
+        "date": "2026-12-29",
+        "ref": 130.8961
+      },
+      {
+        "date": "2026-12-30",
+        "ref": 130.951
       }
     ]
   }
