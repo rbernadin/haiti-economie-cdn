@@ -1,7 +1,43 @@
 {
-  "generated_at": "2027-01-01T13:23:01.826Z",
+  "generated_at": "2027-01-02T13:22:36.978Z",
   "source": "https://haiti-economie-api.onrender.com/api/wp/posts?per_page=12&page=1",
   "items": [
+    {
+      "id": 11733,
+      "slug": "aiti-lonu-debloque-75-millions-de-dollars-pour-les-victimes-des-violences-a-carrefour",
+      "date": "2027-01-02T07:52:02",
+      "modified": "2027-01-02T07:53:16",
+      "title": {
+        "rendered": "Haïti : l’ONU débloque 7,5 millions de dollars pour les victimes des violences à Carrefour"
+      },
+      "excerpt": {
+        "rendered": "<p>Face à l’aggravation de la crise humanitaire à Carrefour, l’ONU mobilise 7,5 millions de dollars pour venir en aide aux familles déplacées, aux résidents et aux communautés d’accueil du sud d’Haïti.</p>\n",
+        "protected": false
+      },
+      "featured_image": "https://haitieconomie.com/wp-content/uploads/2027/01/haiti-carrefour-deplacement-population-crise-humanitaire.jpg",
+      "primary_category": null,
+      "primary_category_slug": null,
+      "categories_names": [],
+      "categories_slugs": []
+    },
+    {
+      "id": 11730,
+      "slug": "guerre-commerciale-les-etats-unis-ferment-leur-marche-aux-voitures-chinoises-pour-au-moins-15-ans",
+      "date": "2027-01-01T23:34:08",
+      "modified": "2027-01-01T23:34:09",
+      "title": {
+        "rendered": "Guerre commerciale : les États-Unis ferment leur marché aux voitures chinoises pour au moins 15 ans"
+      },
+      "excerpt": {
+        "rendered": "<p>Donald Trump a signé une loi fermant le marché automobile américain aux constructeurs chinois pour au moins quinze ans. Entre sécurité nationale et protectionnisme économique, cette décision marque un tournant dans la rivalité industrielle entre les deux premières puissances économiques mondiales.</p>\n",
+        "protected": false
+      },
+      "featured_image": "https://haitieconomie.com/wp-content/uploads/2027/01/voitures-chinoises-interdiction-etats-unis-2027.jpg",
+      "primary_category": null,
+      "primary_category_slug": null,
+      "categories_names": [],
+      "categories_slugs": []
+    },
     {
       "id": 11724,
       "slug": "transferts-dargent-la-menace-americaine-contre-la-somalie-rappelle-la-vulnerabilite-economique-dhaiti",
@@ -177,42 +213,6 @@
         "protected": false
       },
       "featured_image": "https://haitieconomie.com/wp-content/uploads/2026/08/centres-d-inscription-et-de-vote-en-Haiti.jpg",
-      "primary_category": null,
-      "primary_category_slug": null,
-      "categories_names": [],
-      "categories_slugs": []
-    },
-    {
-      "id": 11652,
-      "slug": "haiti-les-elections-du-13-decembre-reportees-le-cep-prepare-un-nouveau-calendrier",
-      "date": "2026-10-07T07:59:43",
-      "modified": "2026-10-07T07:59:44",
-      "title": {
-        "rendered": "Haïti : les élections du 13 décembre reportées, le CEP prépare un nouveau calendrier"
-      },
-      "excerpt": {
-        "rendered": "<p>Le CEP reporte les élections prévues le 13 décembre 2026 et prépare un nouveau calendrier électoral. Aucune nouvelle date n’a encore été fixée.</p>\n",
-        "protected": false
-      },
-      "featured_image": "https://haitieconomie.com/wp-content/uploads/2026/10/haiti-elections-13-decembre-2026-reportees.jpg",
-      "primary_category": null,
-      "primary_category_slug": null,
-      "categories_names": [],
-      "categories_slugs": []
-    },
-    {
-      "id": 11649,
-      "slug": "semaine-de-lindustrie-une-vitrine-utile-mais-peut-elle-reellement-relancer-lindustrie-haitienne",
-      "date": "2026-10-05T18:57:28",
-      "modified": "2026-10-05T18:57:30",
-      "title": {
-        "rendered": "Semaine de l’Industrie : une vitrine utile, mais peut-elle réellement relancer l’industrie haïtienne ?"
-      },
-      "excerpt": {
-        "rendered": "<p>La première Semaine de l’Industrie a mis en valeur les capacités de production et le savoir-faire des entreprises haïtiennes. Mais au-delà des visites, panels et foires, la relance industrielle dépendra surtout d’améliorations concrètes de l’environnement des affaires.</p>\n",
-        "protected": false
-      },
-      "featured_image": "https://haitieconomie.com/wp-content/uploads/2026/10/semaine-industrie-haiti-caribbean-bottling-company-2026.jpg",
       "primary_category": null,
       "primary_category_slug": null,
       "categories_names": [],
